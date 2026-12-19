@@ -1,0 +1,13 @@
+.local/
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.env.*
+*.zip
+*.kubeconfig
+kubeconfig
+*.key
+*.pem
+/Medium-draft.html
+/article.md
