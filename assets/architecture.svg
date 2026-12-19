@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="940" viewBox="0 0 1060 940">
+<title>Pod Lens data flow from Kubernetes to a local explanation</title>
+<rect width="1060" height="940" rx="24" fill="#102932"/>
+<g font-family="Arial, sans-serif">
+<text x="54" y="58" fill="#71e2be" font-size="20" font-weight="700">POD LENS    /    LOCAL ARCHITECTURE</text>
+<text x="52" y="117" fill="#ffffff" font-size="49" font-weight="700">How one Pod becomes an explanation</text>
+<rect x="52" y="157" width="956" height="126" rx="16" fill="#f1faf8"/>
+<rect x="76" y="188" width="65" height="65" rx="15" fill="#164955"/>
+<text x="91" y="230" fill="#71e2be" font-size="30" font-weight="700">01</text>
+<text x="168" y="206" fill="#102932" font-size="33" font-weight="700">Kubernetes API</text>
+<text x="700" y="203" fill="#285965" font-size="21" font-weight="600">kind  /  Kubernetes 1.37</text>
+<text x="168" y="248" fill="#25414b" font-size="24" font-weight="400">The lab reader can fetch one of three named Pods.</text>
+<path d="M108 285 v42 m-9 -10 l9 10 9 -10" fill="none" stroke="#71e2be" stroke-width="4"/>
+<text x="168" y="318" fill="#71e2be" font-size="22" font-weight="400">One Pod object</text>
+<rect x="52" y="338" width="956" height="126" rx="16" fill="#f1faf8"/>
+<rect x="76" y="369" width="65" height="65" rx="15" fill="#164955"/>
+<text x="91" y="411" fill="#71e2be" font-size="30" font-weight="700">02</text>
+<text x="168" y="387" fill="#102932" font-size="33" font-weight="700">Python client</text>
+<text x="700" y="384" fill="#285965" font-size="21" font-weight="600">ask.py  +  kubectl</text>
+<text x="168" y="429" fill="#25414b" font-size="24" font-weight="400">The host extracts six fields and keeps the raw Pod local.</text>
+<path d="M108 466 v42 m-9 -10 l9 10 9 -10" fill="none" stroke="#71e2be" stroke-width="4"/>
+<text x="168" y="499" fill="#71e2be" font-size="22" font-weight="400">Six fields</text>
+<rect x="52" y="519" width="956" height="126" rx="16" fill="#f1faf8"/>
+<rect x="76" y="550" width="65" height="65" rx="15" fill="#164955"/>
+<text x="91" y="592" fill="#71e2be" font-size="30" font-weight="700">03</text>
+<text x="168" y="568" fill="#102932" font-size="33" font-weight="700">Docker MCP Gateway</text>
+<text x="700" y="565" fill="#285965" font-size="21" font-weight="600">triage_pod  /  stdio</text>
+<text x="168" y="610" fill="#25414b" font-size="24" font-weight="400">A containerized rule checks the fields and returns an assessment.</text>
+<path d="M108 647 v42 m-9 -10 l9 10 9 -10" fill="none" stroke="#71e2be" stroke-width="4"/>
+<text x="168" y="680" fill="#71e2be" font-size="22" font-weight="400">Client combines facts, assessment and question</text>
+<rect x="52" y="700" width="956" height="126" rx="16" fill="#c3f5e6"/>
+<rect x="76" y="731" width="65" height="65" rx="15" fill="#164955"/>
+<text x="91" y="773" fill="#71e2be" font-size="30" font-weight="700">04</text>
+<text x="168" y="749" fill="#102932" font-size="33" font-weight="700">Docker Model Runner</text>
+<text x="700" y="746" fill="#285965" font-size="21" font-weight="600">Llama 3.2 3B  /  Metal</text>
+<text x="168" y="791" fill="#25414b" font-size="24" font-weight="400">The client prints the model response. No generated command runs.</text>
+<text x="54" y="888" fill="#c8dfdf" font-size="24" font-weight="400">Only the host client reads Kubernetes. The tool and model receive no kubeconfig.</text>
+</g></svg>
